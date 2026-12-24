@@ -1,0 +1,610 @@
+a {
+	text-decoration: none;
+}
+
+@font-face {
+	font-family: 'Baloo Bhaijaan 2';
+	src: url(../fonts/Baloo-Bhaijaan-2-main/BalooBhaijaan2-Regular.ttf);
+}
+
+.container {
+  display: flex;
+ width: 1440px;
+ flex-direction: column;
+ align-items: center;
+ gap: 59px;
+ background: #FFF;
+ justify-content: center;
+ align-items: center;
+}
+
+.frame1 {
+	display: flex;
+ width: 1440px;
+ height: 144px;
+ padding: 10px 32px;
+ justify-content: center;
+  align-items: center;
+  gap: 48px;
+	border: solid 1px gray;
+	position: relative;
+	background: #6F6AC3;
+}
+
+.text3 {
+	width: 100px;
+ flex-shrink: 0;
+ color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+}
+
+.text9:last-child {
+	font-size: 30px;
+	color: #F47AAA;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 32px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+}
+
+.text2:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text3:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text4:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text5:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text6:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text7:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text8:hover {
+	-webkit-text-stroke-width: 1px;
+ -webkit-text-stroke-color: #F47AAA;
+}
+
+.text2 {
+	width: 141px;
+ color: #FFF; 
+ font-family: "Baloo Bhaijaan";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+} 
+
+.text4 {
+	padding: 10px 19px;
+	width: 105px;
+	height: 27px;
+	color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+}
+
+.text5 {
+ color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+ width: 175px;
+ height: 27px;
+}
+
+.text6 {
+ color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+ width: 143px;
+} 
+
+.text7 {
+ width: 75px;
+ color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+}
+
+.text8 {
+ width: 64px;
+ color: #FFF;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 20px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: normal;
+}
+
+.cover {
+	display: flex;
+	width: 1440;
+	height: 764px;
+ align-self: center;
+ background: #FFF;
+ justify-content: center;
+ align-items: center;
+ padding: 10px 32px;
+}
+
+.title {
+ color:#6F6AC3;
+ font-family: "Baloo Bhaijaan";
+ font-size: 128px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: 150px;
+ width: 468px;
+ height: 468px;
+}
+
+.image1 {
+	width: 1000px;
+ height: 668px;
+ border-radius: 100px;
+ background: url(../images/GettyImages-468017040.png) lightgray 50% / cover no-repeat;
+}
+
+@font-face {
+	font-family: "Baloo Bhaijaan";
+	src: url(../fonts/Baloo-Bhaijaan-2-main/BalooBhaijaan2-ExtraBold.ttf);
+}
+
+.frame2 {
+	border-radius: 40px;
+ background:#6F6AC3;
+ display: grid;
+ width: 1440px;
+ height: 767px;
+ transform: rotate(180deg);
+ padding: 84px 12px 32px 24px;
+ row-gap: 77px;
+ column-gap: 36px;
+ grid-template-rows: repeat(2,minmax(0,1fr));
+ grid-template-columns: repeat(4,minmax(0,1fr));
+ grid-auto-flow: row;
+ position: relative;
+ justify-content: center;
+ align-items: center;
+}
+
+.box{
+	border-radius: 40px;
+ background: #F47AAA;
+	display: inline-flex;
+ height: 467px;
+ padding: 24px 37px 24px 26px;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ align-self: start;
+ grid-row: span 1;
+ grid-column: span 1;
+  transform: rotate(180deg);
+}
+
+.box1{
+	border-radius: 40px;
+ background: #F47AAA;
+	display: inline-flex;
+ height: 467px;
+ padding: 24px 37.25px 24px 26px;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ align-self: start;
+ grid-row: span 1;
+ grid-column: span 1;
+  transform: rotate(180deg);
+}
+
+.box2{
+	border-radius: 40px;
+ background: #F47AAA;
+	display: inline-flex;
+ height: 467px;
+ padding: 24px 37.5px 24px 25.5px;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ align-self: start;
+ grid-row: span 1;
+ grid-column: span 1;
+  transform: rotate(180deg);
+}
+
+.box3{
+	border-radius: 40px;
+ background: #F47AAA;
+	display: flex;
+ height: 467px;
+ padding: 24px 31px 24px 32px;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ align-self: start;
+ grid-row: span 1;
+ grid-column: span 1;
+  transform: rotate(180deg);
+}
+.image2 {
+	width: 264px;
+ height: 419px;
+ flex-shrink: 0;
+ border-radius: 40px;
+ background: url(../images/Pinkdress.png) lightgray 50% / cover no-repeat;
+}
+
+.image3 {
+	width: 264px;
+ height: 419px;
+ flex-shrink: 0;
+ border-radius: 40px;
+ background: url(../images/GettyImages-1164126886.png) lightgray 50% / cover no-repeat;
+}
+
+.image4 {
+ width: 264px;
+ height: 419px;
+ flex-shrink: 0;
+ border-radius: 40px;
+ background: url(../images/Ciara.png) lightgray -0.773px 0px / 100.202% 100% no-repeat;
+}
+
+.image5 {
+	width: 264px;
+ height: 419px;
+ border-radius: 40px;
+ background: url(../images/Award.png) lightgray -0.773px 0px / 100.202% 100% no-repeat;
+}
+
+.text10 {
+	color: #F2DFC8;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 24px;
+ font-style: normal;
+ font-weight: 500;
+ line-height: 30px;
+ letter-spacing: 1px;
+ width: 1308px;
+ height: 113px;
+ transform: rotate(180deg);
+ grid-row: 3 / span 1;
+ grid-column: 1 / span 4;
+ text-align: center;
+  bottom: -700px;
+}
+.text11 {
+ color: #F2DFC8;
+ text-align: center;
+ font-family: "Baloo Bhaijaan";
+ font-size: 68px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: 40px; /* 58.824% */
+ letter-spacing: 2.72px;
+ width: 1308px;
+ height: 113px;
+ transform: rotate(180deg);
+  grid-row: 4 / span 1;
+ grid-column: 1 / span 3;
+}
+
+.frame3 {
+ width: 1109px;
+ height: 600px;
+ padding: 117px 36px;
+ border-radius: 100px;
+ background: #F47AAA;
+} 
+
+.frame3 video {
+	height: 582px;
+ align-self: stretch;
+ border-radius: 100px;
+ position: relative;
+ left: 50%;
+ transform: translateX(-50%);
+}
+
+.frame4 {
+  width: 1346px;
+  height: 641px;
+  background: #F2DFC8;
+  display: flex;
+  align-items: center;
+}
+
+.image6 {
+	width: 786px;
+	height: 537px;
+	border-radius: 786px;
+	background: url(../images/fantasia.png) lightgray 50% / cover no-repeat;
+}
+.text12 {
+	color: #6F6AC3;
+	text-align: left;
+	font-family: "Baloo Bhaijaan 2";
+	font-size: 36px;
+	line-height: 60px;
+	letter-spacing: 1px;
+	width: 539px;
+	height: 540px;
+	position: relative;
+}
+
+.frame5 {
+ width: 1347px;
+ height: 1672px;
+ row-gap: 74px;
+ column-gap: 30px;
+ position: relative;
+ align-items: center;
+ display: grid;
+ grid-template-rows: repeat(8,minmax(0,1fr));
+ grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.text13 {
+ width: 607px;
+ height: 296px;
+ grid-row: 1 / span 1;
+ grid-column: 1 / span 1;
+ color: #6F6AC3;
+ font-size: 70px;
+ font-weight: 400;
+ line-height: normal;
+ position: absolute;
+ font-family: "Baloo Bhaijaan";
+}
+
+.text14 {
+ color: #6F6AC3;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 23px;
+ font-weight: 500;
+ line-height: 40px;
+ grid-row: 3 / span 1;
+ grid-column: 1 / span 1;
+ letter-spacing: 1 px;
+	width: 539px;
+	height: 540px;
+	position: relative;
+}
+
+.image7 {
+ width: 705px;
+ height: 568px;
+ border-radius: 72px;
+  grid-row: 1 / span 1;
+ grid-column: 2 / span 1;
+ transform: scaleX(-1);
+ background: url(../images/Michelle.png) lightgray 50% / cover no-repeat;
+}
+
+.text21 {
+ width: 607px;
+ height: 296px;
+ grid-row: 4 / span 1;
+ grid-column: 2 / span 1;
+ color: #F47AAA;
+ font-size: 70px;
+ font-weight: 400;
+ text-align: right;
+ line-height: normal;
+ font-family: "Baloo Bhaijaan";
+ position: absolute;
+}
+
+.text22 {
+ width: 664px;
+ height: 310px;
+ align-self: relative;
+ grid-row: 5 / span 1;
+ grid-column: 2 / span 1;
+ color: #F47AAA;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 23px;
+ font-weight: 500;
+ line-height: 40px;
+ letter-spacing: 1 px;
+ text-align: right;
+}
+
+.image9 {
+ width: 705px;
+ height: 568px;
+ border-radius: 72px;
+  grid-row: 2 / span 1;
+ grid-column: 2 / span 1;
+ transform: scaleX(-1);
+ background: url(../images/BRG.png) lightgray 50% / cover no-repeat;
+}
+
+.text23 {
+ width: 630px;
+ height: 568px;
+ grid-row: 7 / span 1;
+ grid-column: 1 / span 1;
+ justify-self: MAX;
+ color: #6F6AC3;
+ font-size: 75px;
+ letter-spacing: 1px;
+ font-weight: 400;
+ line-height: normal;
+ font-family: "Baloo Bhaijaan";
+ position: absolute;
+}
+
+.text24 {
+  width: 600px;
+ height: 500px;
+ grid-row: 8 / span 1;
+ grid-column: 1 / span 1;
+ color: #6F6AC3;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 23px;
+ font-weight: 500;
+ line-height: 40px;
+ letter-spacing: 1 px;
+ text-align: left;
+}
+
+.image10 {
+  width: 705px;
+ height: 568px;
+ border-radius: 72px;
+ transform: scaleX(-1);
+  grid-row: 8 / span 1;
+ grid-column: 2 / span 1;
+ background: url(../images/Techsummit2.png) lightgray 50% / cover no-repeat;
+}
+
+.frame6 {
+ width: 1356px;
+ height: 600px;
+ background:#F47AAA;
+  display: flex;
+ align-items: center;
+  padding: 0px 12px;
+}
+
+.text15 {
+ color: #F2DFC8;
+	text-align: left;
+	font-family: "Baloo Bhaijaan 2";
+	font-size: 34px;
+	line-height: 60px;
+	letter-spacing: 1px;
+	width: 539px;
+	height: 540px;
+	position: relative;
+}
+
+.eclipse { 
+ 	display: flex;
+ padding: 54.856px 108px 483.144px 107px;
+ justify-content: center;
+ align-items: right;
+ border-radius: 400px;
+ background: #6F6AC3;
+ position: relative;
+ width: 786px;
+	height: 64px;
+	border-radius: 786px;
+ }
+
+.text16 {
+  width: 763px;
+ color: #F2DFC8;
+ font-family: "Baloo Bhaijaan";
+ font-size: 84px;
+ font-weight: 500;
+ line-height: normal;
+ justify-content: center;
+  position: absolute;
+  text-align: center;
+}
+
+.frame7{
+ background:#6F6AC3;
+ width: 1356px;
+ height: 632px;
+ display: flex;
+ align-items: center;
+ gap: 48px;
+ padding: 30px 12px;
+}
+
+.text18 {
+ font-family: "Baloo Bhaijaan 2";
+ color: #F2DFC8;
+ font-size: 32px;
+ font-style: normal;
+ font-weight: 500;
+ line-height: 40px;
+ letter-spacing: 1px;
+ position: relative;
+  text-align: center;
+}
+
+.image8 {
+	width: 507px;
+ height: 556px;
+  border-radius: 332px;
+ background: url(../images/beverly-bond.png) lightgray 1px -78px / 100% 137% no-repeat;
+}
+
+.frame8{
+  display: flex;
+ width: 1440px;
+ height: 224px;
+ justify-content: center;
+  align-items: center;
+  gap: 48px;
+	border: solid 1px #F47AAA;
+	position: relative;
+	 padding: 10px 32px;
+ background: #F2DFC8;
+}
+
+.text19 {
+	width: 1439px;
+ color: #F47AAA;
+ font-family: "Baloo Bhaijaan 2";
+ font-size: 23px;
+ font-style: normal;
+ font-weight: 500;
+ line-height: 40px;
+ letter-spacing: 1 px;
+  position: relative;
+  text-align: center;
+  bottom: -40px;
+}
+
+.text20 {
+ width: 1439px;
+ color: #F47AAA;
+ font-family: "Baloo Bhaijaan";
+ font-size: 64px;
+ font-style: normal;
+ font-weight: 400;
+ letter-spacing: 1 px;
+ position: absolute;
+ text-align: center;
+   bottom: 150px; 
+}
